@@ -1,0 +1,884 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Raktim Nandi | Hotel Management Student — Portfolio</title>
+<meta name="description" content="Raktim Nandi — Hotel Management student specialising in Front Office, Housekeeping and Food &amp; Beverage Service. Explore education, skills, work experience, hotel visits and certifications.">
+<meta name="keywords" content="Raktim Nandi, Hotel Management, Front Office, Housekeeping, Food and Beverage, Hospitality Portfolio">
+<meta name="author" content="Raktim Nandi">
+<meta property="og:title" content="Raktim Nandi | Hotel Management Portfolio">
+<meta property="og:description" content="Front Office • Housekeeping • Food & Beverage Service">
+<meta property="og:type" content="website">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;0,800;1,500&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Scroll progress rail -->
+<div class="scroll-rail" aria-hidden="true">
+  <div class="scroll-rail__fill" id="scrollFill"></div>
+  <div class="scroll-rail__fob" id="scrollFob"></div>
+</div>
+
+<!-- ============ NAVBAR ============ -->
+<header class="navbar" id="navbar">
+  <div class="navbar__inner">
+    <a href="#home" class="brand">
+      <span class="brand__mark">RN</span>
+      <span class="brand__text">Raktim <em>Nandi</em></span>
+    </a>
+
+    <nav class="nav" id="nav">
+      <ul class="nav__list">
+        <li><a href="#home" class="nav__link active" data-floor="G"><span class="nav__floor">G</span>Home</a></li>
+        <li><a href="#about" class="nav__link" data-floor="01"><span class="nav__floor">01</span>About</a></li>
+        <li><a href="#education" class="nav__link" data-floor="02"><span class="nav__floor">02</span>Education</a></li>
+        <li><a href="#skills" class="nav__link" data-floor="03"><span class="nav__floor">03</span>Skills</a></li>
+        <li><a href="#services" class="nav__link" data-floor="04"><span class="nav__floor">04</span>Services</a></li>
+        <li><a href="#work" class="nav__link" data-floor="05"><span class="nav__floor">05</span>Work Experience</a></li>
+        <li><a href="#visits" class="nav__link" data-floor="06"><span class="nav__floor">06</span>Hotel Visits</a></li>
+        <li><a href="#gallery" class="nav__link" data-floor="07"><span class="nav__floor">07</span>Gallery</a></li>
+        <!-- <li><a href="#certificates" class="nav__link" data-floor="08"><span class="nav__floor">09</span>Certificates</a></li> -->
+        <li><a href="#contact" class="nav__link" data-floor="09"><span class="nav__floor">08</span>Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="navbar__actions">
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode" title="Toggle dark / light mode">
+        <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18"><circle cx="12" cy="12" r="4.5"/><g stroke-linecap="round"><line x1="12" y1="1.5" x2="12" y2="4"/><line x1="12" y1="20" x2="12" y2="22.5"/><line x1="1.5" y1="12" x2="4" y2="12"/><line x1="20" y1="12" x2="22.5" y2="12"/><line x1="4.6" y1="4.6" x2="6.3" y2="6.3"/><line x1="17.7" y1="17.7" x2="19.4" y2="19.4"/><line x1="4.6" y1="19.4" x2="6.3" y2="17.7"/><line x1="17.7" y1="6.3" x2="19.4" y2="4.6"/></g></svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4 8.5 8.5 0 1 0 20 14.5Z"/></svg>
+      </button>
+      <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- ============ HOME ============ -->
+<section id="home" class="hero">
+  <div class="hero__texture" aria-hidden="true"></div>
+  <div class="hero__inner container">
+    <div class="hero__copy">
+      <h1 class="hero__title" data-reveal>
+        <span class="hero__hello">Welcome to my desk,</span>
+        <span class="type-target" id="typeTarget">Raktim Nandi</span>
+      </h1>
+      <p class="hero__role" data-reveal>Hotel Management Student</p>
+      <p class="eyebrow" data-reveal>Front Office <span class="dot">•</span> Housekeeping <span class="dot">•</span> Room Inspection</p>
+      <p class="hero__desc" data-reveal>Training in the art of genuine hospitality — where a warm welcome, a well-set table and an impeccably turned-down room all tell the same story: the guest comes first.</p>
+      <div class="hero__cta" data-reveal>
+        <a href="#contact" class="btn btn--primary">
+          <span>Contact Me</span>
+        </a>
+      </div>
+    </div>
+
+    <div class="hero__portrait" data-reveal>
+      <div class="keytag">
+        <div class="keytag__hole"></div>
+        <img src="assets/Raktim.png" alt="Portrait of Raktim Nandi" class="keytag__img" width="480" height="560">
+        <div class="keytag__plate">
+          <span class="keytag__room">ROOM</span>
+          <span class="keytag__num">2026</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <a href="#about" class="scroll-cue" aria-label="Scroll to About section">
+    <span class="scroll-cue__line"></span>
+    <span>Scroll</span>
+  </a>
+</section>
+
+<main>
+
+<!-- ============ ABOUT ============ -->
+<section id="about" class="section">
+  <div class="container">
+    <p class="floor-eyebrow" data-reveal><span>01</span>About</p>
+    <h2 class="section-title" data-reveal>The person behind the front desk</h2>
+
+    <div class="about__grid">
+      <div class="about__text" data-reveal>
+        <p>I'm Raktim Nandi, a Hotel Management student who believes hospitality is a craft — one part discipline, one part instinct. Across front office, housekeeping and food &amp; beverage rotations, I've learned that a guest's experience is built in the details most people never notice: a room turned down before they ask, an order remembered from the night before, a check-in that feels like being expected rather than processed.</p>
+        <p>My training has taken me from classroom case studies to hotel floors during industrial exposure, where I practised the operational rhythm of a working property — covers, cut-offs, occupancy, and the quiet choreography that keeps a hotel running. I'm now building toward a career in guest-facing hotel operations, with front office and guest relations as my primary interest.</p>
+
+        <div class="badges" aria-label="Professional skill badges">
+          <span class="badge">Room Inspection</span>
+          <span class="badge">Guest Amenities</span>
+          <span class="badge">Housekeeping SOPs</span>
+          <span class="badge">COSHH</span>
+          <span class="badge">Hygiene Standards</span>
+          <span class="badge">Multitasking</span>
+          <span class="badge">Cleaning Chemicals</span>
+          <span class="badge">Health & Safety</span>
+        </div>
+
+        <div class="hero__cta">
+          <a href="assets/Raktim-Nandi-Resume.pdf" class="btn btn--primary" download><span>Download Resume</span></a>
+          <a href="#contact" class="btn btn--ghost"><span>Contact Me</span></a>
+        </div>
+      </div>
+
+      <div class="about__stats" data-reveal>
+        <div class="stat-card">
+          <span class="stat-card__num">3+</span>
+          <span class="stat-card__label">Departments Trained In</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-card__num">2100+</span>
+          <span class="stat-card__label">Industrial Training Hours</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-card__num">10+</span>
+          <span class="stat-card__label">Hotels Visited &amp; Studied</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-card__num">3+</span>
+          <span class="stat-card__label">Certifications Earned</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ EDUCATION ============ -->
+<section id="education" class="section section--tint">
+  <div class="container">
+    <p class="floor-eyebrow" data-reveal><span>02</span>Education</p>
+    <h2 class="section-title" data-reveal>Academic record</h2>
+
+    <div class="timeline">
+      <div class="timeline__line" aria-hidden="true"></div>
+
+      <div class="timeline__item" data-reveal>
+        <div class="timeline__dot"></div>
+        <div class="timeline__card">
+          <span class="timeline__year">2022 – 2024</span>
+          <h3>Master Of Science In Hospitality Management</h3>
+          <p class="timeline__meta">SUBHAS BOSE INSTITUTE OF HOTEL MANAGEMENT NEW TOWN, JATRAGACHI-KOLKATA</p>
+          <p>
+            Developing industry-ready hospitality skills through practical training, operational excellence, 
+            and guest-focused service at Subhas Bose Institute of Hotel Management.
+          </p>
+        </div>
+      </div>
+
+      <div class="timeline__item" data-reveal>
+        <div class="timeline__dot"></div>
+        <div class="timeline__card">
+          <span class="timeline__year">2018 – 2021</span>
+          <h3>History Honours</h3>
+          <p class="timeline__meta">Bankura Sammilani College</p>
+          <p>
+            Completed History Honours, strengthening analytical thinking, research skills, critical reasoning, and effective communication.
+          </p>
+        </div>
+      </div>
+
+      <div class="timeline__item" data-reveal>
+        <div class="timeline__dot"></div>
+        <div class="timeline__card">
+          <span class="timeline__year">2018</span>
+          <h3>Higher Secondary under WBCHSE</h3>
+          <p class="timeline__meta">Mankanali High School</p>
+          <p>
+            Completed Higher Secondary education in the Arts stream, enhancing critical thinking, communication, and analytical abilities while preparing for higher education.
+          </p>
+        </div>
+      </div>
+
+      <div class="timeline__item" data-reveal>
+        <div class="timeline__dot"></div>
+        <div class="timeline__card">
+          <span class="timeline__year">2016</span>
+          <h3>Secondary under WBBS</h3>
+          <p class="timeline__meta">Mankanali High School</p>
+          <p>
+            Successfully completed secondary education, building a strong academic foundation and developing essential communication, analytical, and problem-solving skills.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SKILLS ============ -->
+<section id="skills" class="section">
+  <div class="container">
+    <p class="floor-eyebrow" data-reveal><span>03</span>Skills</p>
+    <h2 class="section-title" data-reveal>What I bring to the floor</h2>
+
+    <div class="grid grid--3">
+      <article class="skill-card" data-reveal>
+        <div class="skill-card__icon" data-icon="front-office"></div>
+        <h3>Front Office</h3>
+        <p>Check-in / check-out, reservations, guest folios and night audit fundamentals.</p>
+      </article>
+      <article class="skill-card" data-reveal>
+        <div class="skill-card__icon" data-icon="housekeeping"></div>
+        <h3>Housekeeping</h3>
+        <p>Room inspection standards, linen management and turndown service.</p>
+      </article>
+      <article class="skill-card" data-reveal>
+        <div class="skill-card__icon" data-icon="food-production"></div>
+        <h3>Minibar Control</h3>
+        <p>Managing minibar inventory, tracking consumption, and ensuring product availability.</p>
+      </article>
+      <article class="skill-card" data-reveal>
+        <div class="skill-card__icon" data-icon="fb-service"></div>
+        <h3>Towel Art</h3>
+        <p>Creating intricate towel designs and maintaining high standards of presentation.</p>
+      </article>
+      <article class="skill-card" data-reveal>
+        <div class="skill-card__icon" data-icon="guest-relations"></div>
+        <h3>Guest Relations</h3>
+        <p>Handling requests and feedback with empathy and composure.</p>
+      </article>
+      <article class="skill-card" data-reveal>
+        <div class="skill-card__icon" data-icon="communication"></div>
+        <h3>Communication</h3>
+        <p>Clear, courteous communication across guests, teams and departments.</p>
+      </article>
+      <article class="skill-card" data-reveal>
+        <div class="skill-card__icon" data-icon="leadership"></div>
+        <h3>Leadership</h3>
+        <p>Leading shift tasks and coordinating juniors during college events.</p>
+      </article>
+      <!-- <article class="skill-card" data-reveal>
+        <div class="skill-card__icon" data-icon="customer-service"></div>
+        <h3>Customer Service</h3>
+        <p>Anticipating needs and resolving concerns to guest satisfaction.</p>
+      </article> -->
+      <article class="skill-card" data-reveal>
+        <div class="skill-card__icon" data-icon="time-management"></div>
+        <h3>Time Management</h3>
+        <p>Meeting service deadlines during high-cover, high-pressure shifts.</p>
+      </article>
+      <article class="skill-card" data-reveal>
+        <div class="skill-card__icon" data-icon="teamwork"></div>
+        <h3>Teamwork</h3>
+        <p>Working cross-department to keep the guest experience seamless.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SERVICES ============ -->
+<section id="services" class="section section--tint">
+  <div class="container">
+    <p class="floor-eyebrow" data-reveal><span>04</span>Services</p>
+    <h2 class="section-title" data-reveal>Where I can support your property</h2>
+
+    <div class="grid grid--3">
+      <article class="service-card" data-reveal>
+        <span class="service-card__num">01</span>
+        <h3>Front Office Operations</h3>
+        <p>Guest check-in/out, reservations support and front desk coordination with a calm, organised approach.</p>
+      </article>
+      <article class="service-card" data-reveal>
+        <span class="service-card__num">02</span>
+        <h3>Housekeeping</h3>
+        <p>Room readiness, inspection standards and linen &amp; amenity management to guest-ready quality.</p>
+      </article>
+      <article class="service-card" data-reveal>
+        <span class="service-card__num">03</span>
+        <h3>Guest Relations</h3>
+        <p>Handling guest queries, feedback and special requests with warmth and discretion.</p>
+      </article>
+      <article class="service-card" data-reveal>
+        <span class="service-card__num">04</span>
+        <h3>Towel Art</h3>
+        <p>Decorative towel folding — swans, elephants and other display pieces — to add a memorable finishing touch to guest rooms.</p>
+      </article>
+      <article class="service-card" data-reveal>
+        <span class="service-card__num">05</span>
+        <h3>Hospitality Presentation</h3>
+        <p>Grooming, etiquette and guest-facing presentation aligned to premium service standards.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ WORK EXPERIENCE ============ -->
+<section id="work" class="section">
+  <div class="container">
+    <p class="floor-eyebrow" data-reveal><span>05</span>Work Experience</p>
+    <h2 class="section-title" data-reveal>On the floor</h2>
+
+    <div class="exp-list">
+
+      <article class="exp-card" data-reveal
+        data-gallery="work-1"
+        data-hotel="The Regal Crown Hotel">
+        <button class="exp-card__imgwrap" data-open-lightbox aria-label="View The Regal Crown Hotel gallery">
+          <img src="assets/work-1.svg" alt="The Regal Crown Hotel" loading="lazy" width="900" height="600">
+          <span class="exp-card__zoom">View Gallery</span>
+        </button>
+        <div class="exp-card__body">
+          <div class="exp-card__head">
+            <h3>The Regal Crown Hotel</h3>
+            <span class="exp-card__duration">Jan 2025 – Jun 2025</span>
+          </div>
+          <p class="exp-card__meta">📍 Kolkata, West Bengal &nbsp;•&nbsp; Front Office Trainee</p>
+          <p class="exp-card__dept"><strong>Departments:</strong> Front Office, Guest Relations</p>
+          <p class="exp-card__desc">Assisted the front desk team through check-in/out procedures, guest registration and reservation updates during a five-star industrial training rotation.</p>
+          <ul class="exp-card__resp">
+            <li>Supported guest check-in and check-out during peak hours</li>
+            <li>Maintained guest folios and coordinated with housekeeping on room status</li>
+            <li>Handled walk-in queries and directed special requests to supervisors</li>
+          </ul>
+          <div class="exp-card__actions">
+            <button class="btn btn--small btn--outline" data-view-details>View Details</button>
+            <button class="btn btn--small btn--primary" data-open-lightbox>View Gallery</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="exp-card" data-reveal
+        data-gallery="work-2"
+        data-hotel="Meridian Grand Hotel">
+        <button class="exp-card__imgwrap" data-open-lightbox aria-label="View Meridian Grand Hotel gallery">
+          <img src="assets/work-2.svg" alt="Meridian Grand Hotel" loading="lazy" width="900" height="600">
+          <span class="exp-card__zoom">View Gallery</span>
+        </button>
+        <div class="exp-card__body">
+          <div class="exp-card__head">
+            <h3>Meridian Grand Hotel</h3>
+            <span class="exp-card__duration">Jul 2025 – Sep 2025</span>
+          </div>
+          <p class="exp-card__meta">📍 New Delhi &nbsp;•&nbsp; Housekeeping Trainee</p>
+          <p class="exp-card__dept"><strong>Departments:</strong> Housekeeping, Laundry</p>
+          <p class="exp-card__desc">Rotated through room attendant and linen room duties, learning inspection checklists and turndown standards used across guest floors.</p>
+          <ul class="exp-card__resp">
+            <li>Executed daily room cleaning to five-star checklist standards</li>
+            <li>Assisted with linen inventory and amenity replenishment</li>
+            <li>Performed turndown service for VIP guest rooms</li>
+          </ul>
+          <div class="exp-card__actions">
+            <button class="btn btn--small btn--outline" data-view-details>View Details</button>
+            <button class="btn btn--small btn--primary" data-open-lightbox>View Gallery</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="exp-card" data-reveal
+        data-gallery="work-3"
+        data-hotel="Azure Bay Resort">
+        <button class="exp-card__imgwrap" data-open-lightbox aria-label="View Azure Bay Resort gallery">
+          <img src="assets/work-3.svg" alt="Azure Bay Resort" loading="lazy" width="900" height="600">
+          <span class="exp-card__zoom">View Gallery</span>
+        </button>
+        <div class="exp-card__body">
+          <div class="exp-card__head">
+            <h3>Azure Bay Resort</h3>
+            <span class="exp-card__duration">Oct 2025 – Dec 2025</span>
+          </div>
+          <p class="exp-card__meta">📍 Digha, West Bengal &nbsp;•&nbsp; F&amp;B Service Trainee</p>
+          <p class="exp-card__dept"><strong>Departments:</strong> Restaurant, Banquets</p>
+          <p class="exp-card__desc">Served in the all-day dining restaurant and supported banquet functions, learning course sequencing and buffet service for large covers.</p>
+          <ul class="exp-card__resp">
+            <li>Took and served orders across breakfast, lunch and dinner covers</li>
+            <li>Set up and replenished buffet stations for banquet events</li>
+            <li>Coordinated with kitchen on order timing and special dietary requests</li>
+          </ul>
+          <div class="exp-card__actions">
+            <button class="btn btn--small btn--outline" data-view-details>View Details</button>
+            <button class="btn btn--small btn--primary" data-open-lightbox>View Gallery</button>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ HOTEL VISITS ============ -->
+<section id="visits" class="section section--tint">
+  <div class="container">
+    <p class="floor-eyebrow" data-reveal><span>06</span>Hotel Visits</p>
+    <h2 class="section-title" data-reveal>Industry exposure visits</h2>
+
+    <div class="exp-list">
+
+      <article class="exp-card" data-reveal data-hotel="The LaLiT Golf &amp; Spa Resort Goa">
+        <div class="exp-card__imgwrap" data-carousel>
+          <div class="exp-card__slides">
+            <img src="assets/visiting/The Lalit Goa 1.jpg" alt="The LaLiT Golf &amp; Spa Resort Goa" loading="lazy" class="exp-card__slide is-active">
+            <img src="assets/visiting/The Lalit Goa 2.jpg" alt="The LaLiT Golf &amp; Spa Resort Goa" loading="lazy" class="exp-card__slide">
+            <img src="assets/visiting/The Lalit Goa 3.jpg" alt="The LaLiT Golf &amp; Spa Resort Goa" loading="lazy" class="exp-card__slide">
+            <img src="assets/visiting/The Lalit Goa 4.jpg" alt="The LaLiT Golf &amp; Spa Resort Goa" loading="lazy" class="exp-card__slide">
+          </div>
+          <button class="exp-card__arrow exp-card__arrow--prev" data-carousel-prev aria-label="Previous photo">&#10094;</button>
+          <button class="exp-card__arrow exp-card__arrow--next" data-carousel-next aria-label="Next photo">&#10095;</button>
+          <div class="exp-card__dots"></div>
+          <button class="exp-card__zoom-trigger" data-open-lightbox aria-label="View The LaLiT Golf &amp; Spa Resort Goa gallery">
+            <span class="exp-card__zoom">View Gallery</span>
+          </button>
+        </div>
+        <div class="exp-card__body">
+          <div class="exp-card__head">
+            <h3>The LaLiT Golf &amp; Spa Resort Goa</h3>
+            <span class="exp-card__duration">Visited Jan 2025</span>
+          </div>
+          <p class="exp-card__meta">📍 Resort Visit, Goa</p>
+          <p class="exp-card__desc">A resort visit to study golf-and-spa leisure operations, from arrival experience to expansive garden-facing guest wings.</p>
+          <div class="exp-card__actions">
+            <button class="btn btn--small btn--primary" data-open-lightbox>View Gallery</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="exp-card" data-reveal data-hotel="Taj Krishna Hyderabad">
+        <div class="exp-card__imgwrap" data-carousel>
+          <div class="exp-card__slides">
+            <img src="assets/visiting/Taj Krishna Hydrabad 1.jpg" alt="Taj Krishna Hyderabad" loading="lazy" class="exp-card__slide is-active">
+            <img src="assets/visiting/Taj Krishna Hydrabad 2.jpg" alt="Taj Krishna Hyderabad" loading="lazy" class="exp-card__slide">
+            <img src="assets/visiting/Taj Krishna Hydrabad 3.jpg" alt="Taj Krishna Hyderabad" loading="lazy" class="exp-card__slide">
+            <img src="assets/visiting/Taj Krishna Hydrabad 4.jpg" alt="Taj Krishna Hyderabad" loading="lazy" class="exp-card__slide">
+            <img src="assets/visiting/Taj Krishna Hydrabad 5.jpg" alt="Taj Krishna Hyderabad" loading="lazy" class="exp-card__slide">
+            <img src="assets/visiting/Taj Krishna Hydrabad 6.jpg" alt="Taj Krishna Hyderabad" loading="lazy" class="exp-card__slide">
+            <img src="assets/visiting/Taj Krishna Hydrabad 7.jpg" alt="Taj Krishna Hyderabad" loading="lazy" class="exp-card__slide">
+            <img src="assets/visiting/Taj Krishna Hydrabad 8.jpg" alt="Taj Krishna Hyderabad" loading="lazy" class="exp-card__slide">
+            <img src="assets/visiting/Taj Krishna Hydrabad 9.jpg" alt="Taj Krishna Hyderabad" loading="lazy" class="exp-card__slide">
+          </div>
+          <button class="exp-card__arrow exp-card__arrow--prev" data-carousel-prev aria-label="Previous photo">&#10094;</button>
+          <button class="exp-card__arrow exp-card__arrow--next" data-carousel-next aria-label="Next photo">&#10095;</button>
+          <div class="exp-card__dots"></div>
+          <button class="exp-card__zoom-trigger" data-open-lightbox aria-label="View Taj Krishna Hyderabad gallery">
+            <span class="exp-card__zoom">View Gallery</span>
+          </button>
+        </div>
+        <div class="exp-card__body">
+          <div class="exp-card__head">
+            <h3>Taj Krishna Hyderabad</h3>
+            <span class="exp-card__duration">Visited Mar 2025</span>
+          </div>
+          <p class="exp-card__meta">📍 Hotel Visit, Hyderabad</p>
+          <p class="exp-card__desc">An in-depth property tour covering heritage-style interiors, fine-dining service standards and grand staircase guest circulation.</p>
+          <div class="exp-card__actions">
+            <button class="btn btn--small btn--primary" data-open-lightbox>View Gallery</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="exp-card" data-reveal data-hotel="Storii By ITC Hotels">
+        <div class="exp-card__imgwrap" data-carousel>
+          <div class="exp-card__slides">
+            <img src="assets/visiting/Storii By ITC Hotels 1.jpg" alt="Storii By ITC Hotels" loading="lazy" class="exp-card__slide is-active">
+          </div>
+          <button class="exp-card__zoom-trigger" data-open-lightbox aria-label="View Storii By ITC Hotels gallery">
+            <span class="exp-card__zoom">View Gallery</span>
+          </button>
+        </div>
+        <div class="exp-card__body">
+          <div class="exp-card__head">
+            <h3>Storii By ITC Hotels</h3>
+            <span class="exp-card__duration">Visited Apr 2025</span>
+          </div>
+          <p class="exp-card__meta">📍 Resort Visit, Kolkata</p>
+          <p class="exp-card__desc">A study visit to a boutique resort-and-spa concept, focused on curated guest experiences on a smaller property scale.</p>
+          <div class="exp-card__actions">
+            <button class="btn btn--small btn--primary" data-open-lightbox>View Gallery</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="exp-card" data-reveal data-hotel="ITC Royal Bengal">
+        <div class="exp-card__imgwrap" data-carousel>
+          <div class="exp-card__slides">
+            <img src="assets/visiting/ITC Royal Bengal 1.jpg" alt="ITC Royal Bengal" loading="lazy" class="exp-card__slide is-active">
+            <img src="assets/visiting/ITC Royal Bengal 2.jpg" alt="ITC Royal Bengal" loading="lazy" class="exp-card__slide">
+          </div>
+          <button class="exp-card__arrow exp-card__arrow--prev" data-carousel-prev aria-label="Previous photo">&#10094;</button>
+          <button class="exp-card__arrow exp-card__arrow--next" data-carousel-next aria-label="Next photo">&#10095;</button>
+          <div class="exp-card__dots"></div>
+          <button class="exp-card__zoom-trigger" data-open-lightbox aria-label="View ITC Royal Bengal gallery">
+            <span class="exp-card__zoom">View Gallery</span>
+          </button>
+        </div>
+        <div class="exp-card__body">
+          <div class="exp-card__head">
+            <h3>ITC Royal Bengal</h3>
+            <span class="exp-card__duration">Visited May 2025</span>
+          </div>
+          <p class="exp-card__meta">📍 Hotel Visit, Kolkata</p>
+          <p class="exp-card__desc">A tour of a flagship luxury property, observing grand-lobby guest flow and premium front-of-house presentation.</p>
+          <div class="exp-card__actions">
+            <button class="btn btn--small btn--primary" data-open-lightbox>View Gallery</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="exp-card" data-reveal data-hotel="Vedik Village">
+        <div class="exp-card__imgwrap" data-carousel>
+          <div class="exp-card__slides">
+            <img src="assets/visiting/Vedik Village 1.jpg" alt="Vedik Village" loading="lazy" class="exp-card__slide is-active">
+            <img src="assets/visiting/Vedik Village 2.jpg" alt="Vedik Village" loading="lazy" class="exp-card__slide">
+          </div>
+          <button class="exp-card__arrow exp-card__arrow--prev" data-carousel-prev aria-label="Previous photo">&#10094;</button>
+          <button class="exp-card__arrow exp-card__arrow--next" data-carousel-next aria-label="Next photo">&#10095;</button>
+          <div class="exp-card__dots"></div>
+          <button class="exp-card__zoom-trigger" data-open-lightbox aria-label="View Vedik Village gallery">
+            <span class="exp-card__zoom">View Gallery</span>
+          </button>
+        </div>
+        <div class="exp-card__body">
+          <div class="exp-card__head">
+            <h3>Vedik Village</h3>
+            <span class="exp-card__duration">Visited Jun 2025</span>
+          </div>
+          <p class="exp-card__meta">📍 Resort Visit, Kolkata</p>
+          <p class="exp-card__desc">An educational visit to a themed eco-resort, studying rural-inspired architecture and its guest-experience storytelling.</p>
+          <div class="exp-card__actions">
+            <button class="btn btn--small btn--primary" data-open-lightbox>View Gallery</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="exp-card" data-reveal data-hotel="Ibis Hotel Kolkata">
+        <div class="exp-card__imgwrap" data-carousel>
+          <div class="exp-card__slides">
+            <img src="assets/visiting/Ibis Hotel Kolkata 1.jpg" alt="Ibis Hotel Kolkata" loading="lazy" class="exp-card__slide is-active">
+          </div>
+          <button class="exp-card__zoom-trigger" data-open-lightbox aria-label="View Ibis Hotel Kolkata gallery">
+            <span class="exp-card__zoom">View Gallery</span>
+          </button>
+        </div>
+        <div class="exp-card__body">
+          <div class="exp-card__head">
+            <h3>Ibis Hotel Kolkata</h3>
+            <span class="exp-card__duration">Visited Jul 2025</span>
+          </div>
+          <p class="exp-card__meta">📍 Hotel Visit, Kolkata</p>
+          <p class="exp-card__desc">A visit focused on efficient business-hotel operations and streamlined front office service for high-turnover guests.</p>
+          <div class="exp-card__actions">
+            <button class="btn btn--small btn--primary" data-open-lightbox>View Gallery</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="exp-card" data-reveal data-hotel="Polo Floatel - Kolkata">
+        <div class="exp-card__imgwrap" data-carousel>
+          <div class="exp-card__slides">
+            <img src="assets/visiting/Polo Flotel Kolkata 1.jpg" alt="Polo Floatel - Kolkata" loading="lazy" class="exp-card__slide is-active">
+            <img src="assets/visiting/Polo Flotel Kolkata 2.jpg" alt="Polo Floatel - Kolkata" loading="lazy" class="exp-card__slide">
+            <img src="assets/visiting/Polo Flotel Kolkata 3.jpg" alt="Polo Floatel - Kolkata" loading="lazy" class="exp-card__slide">
+            <img src="assets/visiting/Polo Flotel Kolkata 4.jpg" alt="Polo Floatel - Kolkata" loading="lazy" class="exp-card__slide">
+          </div>
+          <button class="exp-card__arrow exp-card__arrow--prev" data-carousel-prev aria-label="Previous photo">&#10094;</button>
+          <button class="exp-card__arrow exp-card__arrow--next" data-carousel-next aria-label="Next photo">&#10095;</button>
+          <div class="exp-card__dots"></div>
+          <button class="exp-card__zoom-trigger" data-open-lightbox aria-label="View Polo Floatel - Kolkata gallery">
+            <span class="exp-card__zoom">View Gallery</span>
+          </button>
+        </div>
+        <div class="exp-card__body">
+          <div class="exp-card__head">
+            <h3>Polo Floatel - Kolkata</h3>
+            <span class="exp-card__duration">Visited Aug 2025</span>
+          </div>
+          <p class="exp-card__meta">📍 Hotel Visit, Kolkata</p>
+          <p class="exp-card__desc">A tour of a unique floating hotel on the Hooghly river, studying riverside F&amp;B service and space-efficient layouts.</p>
+          <div class="exp-card__actions">
+            <button class="btn btn--small btn--primary" data-open-lightbox>View Gallery</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="exp-card" data-reveal data-hotel="Novotel Kolkata - Hotel &amp; Residences">
+        <div class="exp-card__imgwrap" data-carousel>
+          <div class="exp-card__slides">
+            <img src="assets/visiting/Novohotel Kolkata 1.jpg" alt="Novotel Kolkata - Hotel &amp; Residences" loading="lazy" class="exp-card__slide is-active">
+            <img src="assets/visiting/Novohotel Kolkata 2.jpg" alt="Novotel Kolkata - Hotel &amp; Residences" loading="lazy" class="exp-card__slide">
+            <img src="assets/visiting/Novohotel Kolkata 3.jpg" alt="Novotel Kolkata - Hotel &amp; Residences" loading="lazy" class="exp-card__slide">
+            <img src="assets/visiting/Novohotel Kolkata 4.jpg" alt="Novotel Kolkata - Hotel &amp; Residences" loading="lazy" class="exp-card__slide">
+            <img src="assets/visiting/Novohotel Kolkata 5.jpg" alt="Novotel Kolkata - Hotel &amp; Residences" loading="lazy" class="exp-card__slide">
+            <img src="assets/visiting/Novohotel Kolkata 6.jpg" alt="Novotel Kolkata - Hotel &amp; Residences" loading="lazy" class="exp-card__slide">
+            <img src="assets/visiting/Novohotel Kolkata 7.jpg" alt="Novotel Kolkata - Hotel &amp; Residences" loading="lazy" class="exp-card__slide">
+            <img src="assets/visiting/Novohotel Kolkata 8.jpg" alt="Novotel Kolkata - Hotel &amp; Residences" loading="lazy" class="exp-card__slide">
+          </div>
+          <button class="exp-card__arrow exp-card__arrow--prev" data-carousel-prev aria-label="Previous photo">&#10094;</button>
+          <button class="exp-card__arrow exp-card__arrow--next" data-carousel-next aria-label="Next photo">&#10095;</button>
+          <div class="exp-card__dots"></div>
+          <button class="exp-card__zoom-trigger" data-open-lightbox aria-label="View Novotel Kolkata - Hotel &amp; Residences gallery">
+            <span class="exp-card__zoom">View Gallery</span>
+          </button>
+        </div>
+        <div class="exp-card__body">
+          <div class="exp-card__head">
+            <h3>Novotel Kolkata - Hotel &amp; Residences</h3>
+            <span class="exp-card__duration">Visited Sep 2025</span>
+          </div>
+          <p class="exp-card__meta">📍 Hotel Visit, Kolkata</p>
+          <p class="exp-card__desc">A property visit covering large-scale banquet operations, residences-style guest stays and multi-outlet F&amp;B coordination.</p>
+          <div class="exp-card__actions">
+            <button class="btn btn--small btn--primary" data-open-lightbox>View Gallery</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="exp-card" data-reveal data-hotel="The Westin Kolkata">
+        <div class="exp-card__imgwrap" data-carousel>
+          <div class="exp-card__slides">
+            <img src="assets/visiting/The Westin Kolkata 1.jpg" alt="The Westin Kolkata" loading="lazy" class="exp-card__slide is-active">
+            <img src="assets/visiting/The Westin Kolkata 2.jpg" alt="The Westin Kolkata" loading="lazy" class="exp-card__slide">
+          </div>
+          <button class="exp-card__arrow exp-card__arrow--prev" data-carousel-prev aria-label="Previous photo">&#10094;</button>
+          <button class="exp-card__arrow exp-card__arrow--next" data-carousel-next aria-label="Next photo">&#10095;</button>
+          <div class="exp-card__dots"></div>
+          <button class="exp-card__zoom-trigger" data-open-lightbox aria-label="View The Westin Kolkata gallery">
+            <span class="exp-card__zoom">View Gallery</span>
+          </button>
+        </div>
+        <div class="exp-card__body">
+          <div class="exp-card__head">
+            <h3>The Westin Kolkata</h3>
+            <span class="exp-card__duration">Visited Oct 2025</span>
+          </div>
+          <p class="exp-card__meta">📍 Hotel Visit, Kolkata-Rajarhat</p>
+          <p class="exp-card__desc">A study visit to a business-district hotel, observing event-space operations and corporate guest service standards.</p>
+          <div class="exp-card__actions">
+            <button class="btn btn--small btn--primary" data-open-lightbox>View Gallery</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="exp-card" data-reveal data-hotel="Lalit Great Eastern">
+        <div class="exp-card__imgwrap" data-carousel>
+          <div class="exp-card__slides">
+            <img src="assets/visiting/Lalit Great Eastern 1.jpg" alt="Lalit Great Eastern" loading="lazy" class="exp-card__slide is-active">
+            <img src="assets/visiting/Lalit Great Eastern 2.jpg" alt="Lalit Great Eastern" loading="lazy" class="exp-card__slide">
+            <img src="assets/visiting/Lalit Great Eastern 3.jpg" alt="Lalit Great Eastern" loading="lazy" class="exp-card__slide">
+          </div>
+          <button class="exp-card__arrow exp-card__arrow--prev" data-carousel-prev aria-label="Previous photo">&#10094;</button>
+          <button class="exp-card__arrow exp-card__arrow--next" data-carousel-next aria-label="Next photo">&#10095;</button>
+          <div class="exp-card__dots"></div>
+          <button class="exp-card__zoom-trigger" data-open-lightbox aria-label="View Lalit Great Eastern gallery">
+            <span class="exp-card__zoom">View Gallery</span>
+          </button>
+        </div>
+        <div class="exp-card__body">
+          <div class="exp-card__head">
+            <h3>Lalit Great Eastern</h3>
+            <span class="exp-card__duration">Visited Nov 2025</span>
+          </div>
+          <p class="exp-card__meta">📍 Hotel Visit, Kolkata</p>
+          <p class="exp-card__desc">A visit to one of Kolkata's most storied heritage hotels, studying legacy hospitality alongside modern service upkeep.</p>
+          <div class="exp-card__actions">
+            <button class="btn btn--small btn--primary" data-open-lightbox>View Gallery</button>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ GALLERY ============ -->
+<section id="gallery" class="section">
+  <div class="container">
+    <p class="floor-eyebrow" data-reveal><span>07</span>Gallery</p>
+    <h2 class="section-title" data-reveal>Moments from the floor</h2>
+
+    <div class="filter-bar" role="tablist" aria-label="Gallery categories" data-reveal>
+      <button class="filter-chip is-active" data-filter="all" role="tab" aria-selected="true">All</button>
+      <button class="filter-chip" data-filter="training" role="tab" aria-selected="false">Industrial Training</button>
+      <button class="filter-chip" data-filter="visits" role="tab" aria-selected="false">Hotel Visits</button>
+      <button class="filter-chip" data-filter="events" role="tab" aria-selected="false">College Events</button>
+      <button class="filter-chip" data-filter="food" role="tab" aria-selected="false">Food Presentation</button>
+      <button class="filter-chip" data-filter="towel" role="tab" aria-selected="false">Towel Art</button>
+      <button class="filter-chip" data-filter="certificates" role="tab" aria-selected="false">Certificates</button>
+    </div>
+
+    <div class="masonry" id="masonry">
+      <!-- items injected/enhanced by script.js also work statically -->
+    </div>
+  </div>
+</section>
+
+<!-- ============ CERTIFICATES ============
+<section id="certificates" class="section section--tint">
+  <div class="container">
+    <p class="floor-eyebrow" data-reveal><span>08</span>Certificates</p>
+    <h2 class="section-title" data-reveal>Certifications &amp; recognitions</h2>
+
+    <div class="grid grid--4">
+      <article class="cert-card" data-reveal data-gallery="cert-1" data-hotel="Front Office Operations">
+        <button class="cert-card__imgwrap" data-open-lightbox aria-label="View Front Office Operations certificate">
+          <img src="assets/cert-1.svg" alt="Certificate: Front Office Operations" loading="lazy" width="640" height="640">
+        </button>
+        <div class="cert-card__body">
+          <h3>Front Office Operations</h3>
+          <p class="cert-card__meta">Institute of Hotel Management &nbsp;•&nbsp; 2025</p>
+          <button class="btn btn--small btn--outline" data-open-lightbox>View Certificate</button>
+        </div>
+      </article>
+      <article class="cert-card" data-reveal data-gallery="cert-2" data-hotel="Food & Beverage Service Excellence">
+        <button class="cert-card__imgwrap" data-open-lightbox aria-label="View Food and Beverage Service Excellence certificate">
+          <img src="assets/cert-2.svg" alt="Certificate: Food and Beverage Service Excellence" loading="lazy" width="640" height="640">
+        </button>
+        <div class="cert-card__body">
+          <h3>F&amp;B Service Excellence</h3>
+          <p class="cert-card__meta">Azure Bay Resort &nbsp;•&nbsp; 2025</p>
+          <button class="btn btn--small btn--outline" data-open-lightbox>View Certificate</button>
+        </div>
+      </article>
+      <article class="cert-card" data-reveal data-gallery="cert-3" data-hotel="Housekeeping Standards">
+        <button class="cert-card__imgwrap" data-open-lightbox aria-label="View Housekeeping Standards certificate">
+          <img src="assets/cert-3.svg" alt="Certificate: Housekeeping Standards" loading="lazy" width="640" height="640">
+        </button>
+        <div class="cert-card__body">
+          <h3>Housekeeping Standards</h3>
+          <p class="cert-card__meta">Meridian Grand Hotel &nbsp;•&nbsp; 2025</p>
+          <button class="btn btn--small btn--outline" data-open-lightbox>View Certificate</button>
+        </div>
+      </article>
+      <article class="cert-card" data-reveal data-gallery="cert-4" data-hotel="Industrial Training Completion">
+        <button class="cert-card__imgwrap" data-open-lightbox aria-label="View Industrial Training Completion certificate">
+          <img src="assets/cert-4.svg" alt="Certificate: Industrial Training Completion" loading="lazy" width="640" height="640">
+        </button>
+        <div class="cert-card__body">
+          <h3>Industrial Training Completion</h3>
+          <p class="cert-card__meta">The Regal Crown Hotel &nbsp;•&nbsp; 2025</p>
+          <button class="btn btn--small btn--outline" data-open-lightbox>View Certificate</button>
+        </div>
+      </article>
+    </div>
+  </div>
+</section> -->
+
+<!-- ============ CONTACT ============ -->
+<section id="contact" class="section">
+  <div class="container">
+    <p class="floor-eyebrow" data-reveal><span>08</span>Contact</p>
+    <h2 class="section-title" data-reveal>Let's connect at the desk</h2>
+
+    <div class="contact__grid">
+      <div class="contact__info" data-reveal>
+        <p class="contact__intro">Whether it's an opportunity, a question about my training, or simply to say hello — my line is open.</p>
+
+        <div class="contact__block">
+          <p class="contact__heading">Direct Contact</p>
+
+          <a class="contact__row" href="mailto:raktim.nandi@example.com">
+            <span class="contact__icon">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+            </span>
+            <span class="contact__value">raktim.nandi@example.com</span>
+          </a>
+          <a class="contact__row" href="tel:+918436238214">
+            <span class="contact__icon">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3-8.7A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.3 1.8.6 2.7a2 2 0 0 1-.5 2.1L8 9.7a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.5 2.7.6a2 2 0 0 1 1.7 2.1z"/></svg>
+            </span>
+            <span class="contact__value">+91 84362 38214</span>
+          </a>
+          <div class="contact__row">
+            <span class="contact__icon">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 10c0 6-9 12-9 12s-9-6-9-12a9 9 0 1 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </span>
+            <span class="contact__value">Kolkata, West Bengal, India</span>
+          </div>
+
+          <div class="status-row">
+            <span class="status-dot"></span>
+            <span>Available for training &amp; internship opportunities</span>
+          </div>
+        </div>
+
+        <div class="contact__block">
+          <p class="contact__heading">Find Me Elsewhere</p>
+          <div class="contact__socials">
+            <a href="assets/Raktim-Nandi-Resume.pdf" download aria-label="Download Resume" class="social-btn">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="M7 10l5 5 5-5"/><path d="M5 21h14"/></svg>
+            </a>
+            <a href="https://linkedin.com/in/raktimnandi" target="_blank" rel="noopener" aria-label="LinkedIn" class="social-btn">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.05c.53-1 1.82-2.05 3.75-2.05C20.9 8.65 22 11 22 14.4V21h-4v-5.9c0-1.4-.03-3.2-1.95-3.2-1.96 0-2.26 1.53-2.26 3.1V21H9z"/></svg>
+            </a>
+            <a href="https://instagram.com/raktimnandi" target="_blank" rel="noopener" aria-label="Instagram" class="social-btn">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor" stroke="none"/></svg>
+            </a>
+            <a href="https://github.com/raktimnandi" target="_blank" rel="noopener" aria-label="GitHub" class="social-btn">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M12 2C6.48 2 2 6.58 2 12.2c0 4.5 2.87 8.32 6.84 9.67.5.1.68-.22.68-.49 0-.24-.01-.88-.01-1.72-2.78.62-3.37-1.37-3.37-1.37-.45-1.18-1.11-1.5-1.11-1.5-.9-.64.07-.63.07-.63 1 .07 1.53 1.05 1.53 1.05.9 1.56 2.34 1.11 2.91.85.09-.66.35-1.11.64-1.37-2.22-.26-4.56-1.14-4.56-5.06 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.31.1-2.73 0 0 .84-.28 2.75 1.05a9.3 9.3 0 0 1 5 0c1.9-1.33 2.74-1.05 2.74-1.05.56 1.42.21 2.47.1 2.73.65.72 1.03 1.63 1.03 2.75 0 3.93-2.34 4.79-4.57 5.05.36.32.68.94.68 1.9 0 1.37-.01 2.47-.01 2.81 0 .27.18.6.69.49A10.02 10.02 0 0 0 22 12.2C22 6.58 17.52 2 12 2z"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <form class="contact__form" data-reveal id="contactForm" novalidate>
+        <div class="form-row">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" placeholder="Your full name" required>
+        </div>
+        <div class="form-row">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="you@example.com" required>
+        </div>
+        <div class="form-row">
+          <label for="subject">Subject</label>
+          <input type="text" id="subject" name="subject" placeholder="What is this regarding?" required>
+        </div>
+        <div class="form-row">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" placeholder="Write your message..." required></textarea>
+        </div>
+        <button type="submit" class="btn btn--primary btn--full">
+          <span>Send Message</span>
+        </button>
+        <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="container footer__inner">
+    <div class="footer__brand">
+      <span class="brand__mark">RN</span>
+      <span>Raktim Nandi</span>
+    </div>
+    <p>Hotel Management Portfolio &copy; 2026. Crafted with a front-office eye for detail.</p>
+    <a href="#home" class="footer__top" aria-label="Back to top">↑ Back to top</a>
+  </div>
+</footer>
+
+<!-- ============ LIGHTBOX ============ -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer">
+  <div class="lightbox__top">
+    <div class="lightbox__hotel" id="lightboxHotel"></div>
+    <div class="lightbox__counter" id="lightboxCounter"></div>
+    <button class="lightbox__close" id="lightboxClose" aria-label="Close viewer">&times;</button>
+  </div>
+  <button class="lightbox__nav lightbox__nav--prev" id="lightboxPrev" aria-label="Previous image">&#10094;</button>
+  <div class="lightbox__stage" id="lightboxStage">
+    <img src="" alt="" id="lightboxImg" class="lightbox__img">
+  </div>
+  <button class="lightbox__nav lightbox__nav--next" id="lightboxNext" aria-label="Next image">&#10095;</button>
+  <div class="lightbox__bottom">
+    <p class="lightbox__caption" id="lightboxCaption"></p>
+    <button class="lightbox__zoom-btn" id="lightboxZoom" aria-label="Toggle zoom">⤢ Zoom</button>
+  </div>
+</div>
+<div class="lightbox__backdrop" id="lightboxBackdrop"></div>
+
+<!-- ============ DETAILS MODAL ============ -->
+<div class="modal" id="detailsModal" role="dialog" aria-modal="true" aria-label="Experience details">
+  <div class="modal__card">
+    <button class="modal__close" id="modalClose" aria-label="Close details">&times;</button>
+    <div id="modalBody"></div>
+  </div>
+</div>
+<div class="modal__backdrop" id="modalBackdrop"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
